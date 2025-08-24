@@ -1,4 +1,4 @@
-# 抽象代数
+# 抽象代数——群
 
 [TOC]
 
@@ -623,7 +623,6 @@
    > 由群的消去律我们有：$\forall h_1, h_2 \in H$
    > $$
    > \varphi(h_1) = \varphi(h_2) \Rightarrow h_1a = h_2a \Rightarrow h_1 = h_2
-
    > $$
    > 因此 $\varphi$ 是单函数；
    >
@@ -857,7 +856,6 @@
    > 而且，对模 $n$ 加群的每个自同态 $\varphi: \mathbb{Z}_n \rightarrow \mathbb{Z}_n$，若 $\varphi(1) = p$，则对任意 $z \in \mathbb{Z}_n$，由 $z = \underbrace{1 \oplus_n \cdots \oplus_n 1}_{z \text{ 个 } 1}$ 得
    > $$
    > \varphi(z) = \varphi(\underbrace{1 \oplus_n \cdots \oplus_n 1}_{z \text{ 个 } 1}) = \varphi(1) \oplus_n \cdots \oplus_n \varphi(1) = p \oplus_n \cdots \oplus_n p = p \otimes_n z
-
    > $$
    > 因此 $\varphi = \varphi_p$，也即模 $n$ 加群上的自同态 $\varphi$ 由 $\varphi(1)$ 完全确定！
 
@@ -1035,12 +1033,6 @@
    >
    > 因此，对于所有 $g \in G$ 和 $k \in \text{Ker}(\varphi)$，有 $gkg^{-1} \in \text{Ker}(\varphi)$，这表明 $\text{Ker}(\varphi)$ 是 $G$ 的正规子群。
 
-4. 同态核典型练习：
-
-   ![image-20250823021804351](GroupNote_img/image-20250823021804351.png)
-
-   ![image-20250823021819443](GroupNote_img/image-20250823021819443.png)
-
 5. 群同态基本定理：设 $\varphi: G \rightarrow G'$ 是群 $G$ 到群 $G'$ 的同态，则：
    $$
    G/\text{Ker}(\varphi) \cong \varphi(G)
@@ -1069,6 +1061,14 @@
    > 3) 最后，证明 $\forall a, b \in G$ 是同态
    >
    >    $\psi(Ka \circ Kb) = \psi(Kab) = \varphi(ab) = \varphi(a)\varphi(b) = \psi(Ka)\psi(Kb)$，因此 $\psi$ 是同态。
+
+### 典型例题
+
+1. 同态核典型练习：
+
+   ![image-20250823021804351](GroupNote_img/image-20250823021804351.png)
+
+   ![image-20250823021819443](GroupNote_img/image-20250823021819443.png)
 
 ## 群的外直积
 
